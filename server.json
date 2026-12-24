@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.b2bdatahub/mena-b2b-regulatory-mcp-servers",
+  "title": "MENA & GCC B2B Regulatory & Customs MCP",
+  "description": "Pure-HTTP FastMCP server exposing official Saudi SFDA (Drugs, MDMA Devices, CR/700 Facilities, eCosma Cosmetics) and Bahrain/GCC Customs HS-Code import data via Apify.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/b2bdatahub/mena-b2b-regulatory-mcp-servers",
+    "source": "github"
+  },
+  "websiteUrl": "https://b2bdatahub.pages.dev",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/b2bdatahub/mena-b2b-regulatory-mcp-servers:0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token (optional at startup for introspection; required at tool-invocation time). Free Apify accounts extract up to 25 verified records per run.",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=actors,docs,b2bdatahub/saudi-sfda-drugs-registry-scraper,b2bdatahub/saudi-sfda-medical-devices-scraper,b2bdatahub/saudi-sfda-licensed-establishments-scraper,b2bdatahub/saudi-sfda-cosmetics-registry-scraper,b2bdatahub/bahrain-gcc-customs-trade-scraper"
+    }
+  ]
+}
