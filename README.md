@@ -112,5 +112,11 @@ export APIFY_TOKEN="apify_api_..."
 python examples/quick_test.py
 ```
 
+## Companion SDK & Turnkey Packs
+
+- **Python SDK (OpenAI Agents + LangChain + CLI):** https://github.com/b2bdatahub/saudi-sfda-gcc-customs-python
+- **MENA & GCC Regulatory Automation Pack (`$29` — 5 n8n workflows + Python SDK):** https://b2bdatahub.gumroad.com/l/nykbe
+- **Free 23-Node B2B HITL Lead Router for n8n (`$0+` PWYW + Video Walkthrough):** https://b2bdatahub.gumroad.com/l/nnlecx
+
 ## License
 MIT — see [`LICENSE`](./LICENSE). Built & maintained by **[B2B Data Hub](https://b2bdatahub.pages.dev)**.
